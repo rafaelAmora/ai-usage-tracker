@@ -1,0 +1,41 @@
+# Segredos e configuração local 
+
+.env 
+
+.env.* 
+
+!.env.example 
+
+  
+
+# Go 
+
+api/bin/ 
+
+*.exe 
+
+*.test 
+
+*.out 
+
+  
+
+# Node e Angular 
+
+node_modules/ 
+
+dist/ 
+
+.angular/ 
+
+coverage/ 
+
+  
+
+# Sistema e editor 
+
+.DS_Store 
+
+Thumbs.db 
+
+.idea/ 
