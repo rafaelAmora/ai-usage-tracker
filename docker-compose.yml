@@ -1,0 +1,41 @@
+name: ai-usage-tracker 
+
+  
+
+services: 
+
+  localstack: 
+
+    image: localstack/localstack:4.12 
+
+    ports: 
+
+      - "4566:4566" 
+
+    environment: 
+
+      SERVICES: dynamodb 
+
+      AWS_DEFAULT_REGION: us-east-1 
+
+      DYNAMODB_TABLE: usage-events 
+
+    volumes: 
+
+      - "./infra/localstack/init-aws.sh:/etc/localstack/init/ready.d/init-aws.sh:ro" 
+
+    healthcheck: 
+
+      test: 
+
+        - CMD-SHELL 
+
+        - awslocal dynamodb describe-table --region us-east-1 --table-name "$$DYNAMODB_TABLE" 
+
+      interval: 5s 
+
+      timeout: 10s 
+
+      retries: 30 
+
+      start_period: 10s 
