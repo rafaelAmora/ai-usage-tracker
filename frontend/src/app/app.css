@@ -1,0 +1,102 @@
+header {
+  background: var(--pinho);
+  color: #fff;
+}
+
+.conteudo {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: 1.75rem 1rem;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: 2rem;
+}
+
+main h2 {
+  margin-top: 0.5rem;
+  font-size: 1.75rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 1rem;
+}
+
+.campo {
+  display: flex;
+  flex: 1 1 12rem;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+label {
+  font-size: 0.875rem;
+}
+
+input,
+button {
+  box-sizing: border-box;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 0.25rem;
+  font: inherit;
+}
+
+input {
+  width: 100%;
+  padding: 0 0.75rem;
+  background: #fff;
+  color: var(--tinta);
+}
+
+button {
+  padding: 0 2rem;
+  background: var(--ambar);
+  color: var(--tinta);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover:enabled {
+  background: #ffcb52;
+}
+
+button:disabled {
+  background: #45695f;
+  color: #dbe6e2;
+  cursor: not-allowed;
+}
+
+input:focus-visible,
+button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.mensagem {
+  margin: 0;
+  color: var(--tinta-suave);
+  font-size: 1.125rem;
+}
+
+.erro,
+.aviso {
+  margin: 0;
+  padding: 0.875rem 1rem;
+  border-left: 0.375rem solid;
+}
+
+.erro {
+  border-color: #b3261e;
+  background: #fbe4e1;
+  color: #7a1712;
+}
+
+.aviso {
+  border-color: var(--ambar);
+  background: #fdf1d3;
+}
